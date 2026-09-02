@@ -74,6 +74,7 @@ export default function Footer() {
                 { to: '/about', label: 'About' },
                 { to: '/portfolio', label: 'Portfolio' },
                 { to: '/blog', label: 'Blog' },
+                { to: '/resources', label: 'Resources' },
                 { to: '/contact', label: 'Contact' },
               ].map((link) => (
                 <Link

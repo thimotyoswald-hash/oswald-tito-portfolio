@@ -8,6 +8,8 @@ import About from './pages/About'
 import Portfolio from './pages/Portfolio'
 import ProjectDetail from './pages/ProjectDetail'
 import Blog from './pages/Blog'
+import BlogDetail from './pages/BlogDetail'
+import Resources from './pages/Resources'
 import Contact from './pages/Contact'
 
 function App() {
@@ -23,6 +25,8 @@ function App() {
             <Route path="/portfolio" element={<Portfolio />} />
             <Route path="/portfolio/:id" element={<ProjectDetail />} />
             <Route path="/blog" element={<Blog />} />
+            <Route path="/blog/:id" element={<BlogDetail />} />
+            <Route path="/resources" element={<Resources />} />
             <Route path="/contact" element={<Contact />} />
           </Routes>
         </main>
