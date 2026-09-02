@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import { Download, FileText, Code2, Package, CheckSquare, ExternalLink } from 'lucide-react'
 import { useTheme } from '../context/ThemeContext'
 import { resources, resourceCategories } from '../data/resourcesData'
@@ -179,13 +180,13 @@ export default function Resources() {
           <p className={`text-sm mb-6 ${isDark ? 'text-dark-text-muted' : 'text-text-muted'}`}>
             Have a specific template, snippet, or checklist in mind? Let me know and I'll build it.
           </p>
-          <a
-            href="/contact"
+          <Link
+            to="/contact"
             className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-primary to-primary-dark text-white font-semibold rounded-xl hover:shadow-lg hover:shadow-primary/25 transition-all duration-300"
           >
             Request a Resource
             <ExternalLink size={16} />
-          </a>
+          </Link>
         </div>
       </div>
     </div>

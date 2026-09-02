@@ -96,9 +96,9 @@ export default function BlogDetail() {
           <button
             onClick={() => {
               if (navigator.share) {
-                navigator.share({ title: post.title, url: window.location.href })
+                navigator.share({ title: post.title, url: window.location.href }).catch(() => {}) 
               } else {
-                navigator.clipboard.writeText(window.location.href)
+                navigator.clipboard.writeText(window.location.href).catch(() => {})
               }
             }}
             className={`flex items-center gap-2 text-sm font-medium transition-colors ${
