@@ -1,7 +1,9 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import { Calendar, Clock, Search, Mail } from 'lucide-react'
 import { useTheme } from '../context/ThemeContext'
 import { blogPosts, categoriesBlog } from '../data/blogData'
+import ScrollReveal from '../components/ScrollReveal'
 
 export default function Blog() {
   const { isDark } = useTheme()
@@ -105,10 +107,11 @@ export default function Blog() {
         {/* Blog Posts */}
         <div className="grid md:grid-cols-2 gap-6">
           {filteredPosts.map((post) => (
-            <article
-              key={post.id}
+            <ScrollReveal key={post.id}>
+            <Link
+              to={`/blog/${post.id}`}
               id={post.id}
-              className={`group rounded-2xl overflow-hidden border transition-all duration-300 hover:-translate-y-1 hover:shadow-xl ${
+              className={`group rounded-2xl overflow-hidden border transition-all duration-300 hover:-translate-y-1 hover:shadow-xl block ${
                 isDark
                   ? 'bg-dark-surface border-dark-border hover:border-primary/30'
                   : 'bg-white border-border hover:border-primary/30'
@@ -156,7 +159,8 @@ export default function Blog() {
                   </span>
                 </div>
               </div>
-            </article>
+            </Link>
+            </ScrollReveal>
           ))}
         </div>
 
